@@ -1,0 +1,28 @@
+444744,bengt-l%%C3%%A6ben,d,2026-01-21T11:24:34.405306117,Failed to fetch profile for player 444744 after 3 attempts
+844389,sivert-sandberg,f,2026-01-22T12:29:17.204228760,HTTP connect timed out
+847400,rolf-rinaldo,f,2026-01-22T12:30:31.407848873,HTTP connect timed out
+850773,henry-onell,f,2026-01-22T12:31:36.352418076,HTTP connect timed out
+118902,berndt-arvidsson,f,2026-01-22T12:33:17.544140049,HTTP connect timed out
+14689,sven-erik-johansson,f,2026-01-22T12:34:17.547359178,HTTP connect timed out
+45019,lennart-backman,f,2026-01-22T12:35:47.504057287,HTTP connect timed out
+136904,bo-sorman,f,2026-01-22T12:37:04.848316896,HTTP connect timed out
+847380,goran-williams,f,2026-01-22T12:38:23.486430721,HTTP connect timed out
+945918,leif-alestrand,f,2026-01-22T12:39:23.490511993,HTTP connect timed out
+845806,frank-landqvist,f,2026-01-22T12:40:46.079592926,HTTP connect timed out
+848760,lennart-tigerberg,f,2026-01-22T12:41:50.431017476,HTTP connect timed out
+10919,ronald-pettersson,f,2026-01-22T12:42:59.936101461,HTTP connect timed out
+36795,soren-bostrom,f,2026-01-22T12:44:10.656408379,HTTP connect timed out
+14128,ingemar-brandstrom,f,2026-01-22T12:45:25.049368015,HTTP connect timed out
+16361,karl-erik-ehrn,f,2026-01-22T12:46:25.052989525,HTTP connect timed out
+846908,sven-samuelsson,f,2026-01-22T12:48:17.863151445,HTTP connect timed out
+747361,alf-holmqvist,f,2026-01-22T12:49:17.866378371,HTTP connect timed out
+847095,percy-malmros,f,2026-01-22T12:50:50.786174306,HTTP connect timed out
+48006,lars-peterson,f,2026-01-22T12:53:04.646894834,HTTP connect timed out
+41828,cecil-andersson,f,2026-01-22T12:54:16.936250116,HTTP connect timed out
+230331,jonas-eriksson,f,2026-01-27T13:26:39.002041500,Failed to fetch skills: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> </body> </html> 
+69265,marcus-olsson,f,2026-01-27T15:07:45.205678916,Failed to fetch profile for player 69265 after 3 attempts
+26486,lars-sjo,d,2026-01-28T12:26:36.024193054,Remote host terminated the handshake
+93135,robin-holm,d,2026-01-28T13:15:22.640647430,Remote host terminated the handshake
+347175,mans-karlberg,d,2026-01-28T20:09:02.479415815,HTTP connect timed out
+293859,robin-magnusson,d,2026-01-28T20:12:01.867137745,HTTP connect timed out
+345867,andreas-vaglof,d,2026-01-28T20:13:47.465614190,HTTP connect timed out
